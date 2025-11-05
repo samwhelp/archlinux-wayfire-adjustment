@@ -1,0 +1,20 @@
+
+
+##
+## # Wayfire
+##
+
+
+
+
+##
+## ## Package / Wayfire
+##
+
+wayfire
+wf-shell
+#wf-config
+
+
+wlogout
+wofi
